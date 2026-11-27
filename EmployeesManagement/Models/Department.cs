@@ -13,6 +13,6 @@ namespace EmployeesManagement.Models
     [StringLength(200)]
     public string Localizacao { get; set; } = string.Empty;
       
-    public bool Ativo { get; set; } = false
+    public bool Ativo { get; set; } = false;
   }
 }
