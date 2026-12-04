@@ -8,8 +8,15 @@ dotnet run
 
 dotnet watch run
 
-# migração do departamento
 
-dotnet ef migrations add CriarTabelaDepartment 
+## Migrações
 
+# Instalar a ferramenta dotnet-ef (se necessário)
+dotnet ef
+
+# Se der erro "comando não encontrado":
+dotnet tool install --global dotnet-ef
+
+# Criar migrações
+dotnet ef migrations add CriarTabelaEmployees
 dotnet ef database update
