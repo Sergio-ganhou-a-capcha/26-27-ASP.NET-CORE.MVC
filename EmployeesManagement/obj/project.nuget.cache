@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "1/3BoJt1RNI=",
+  "dgSpecHash": "V1ptjGHsYps=",
   "success": true,
   "projectFilePath": "/workspaces/26-27-ASP.NET-CORE.MVC/EmployeesManagement/EmployeesManagement.csproj",
   "expectedPackageFiles": [
@@ -27,7 +27,7 @@
     "/home/codespace/.nuget/packages/microsoft.entityframeworkcore.design/10.0.0/microsoft.entityframeworkcore.design.10.0.0.nupkg.sha512",
     "/home/codespace/.nuget/packages/microsoft.entityframeworkcore.relational/10.0.0/microsoft.entityframeworkcore.relational.10.0.0.nupkg.sha512",
     "/home/codespace/.nuget/packages/microsoft.entityframeworkcore.sqlserver/10.0.0/microsoft.entityframeworkcore.sqlserver.10.0.0.nupkg.sha512",
-    "/home/codespace/.nuget/packages/microsoft.entityframeworkcore.tools/10.0.0/microsoft.entityframeworkcore.tools.10.0.0.nupkg.sha512",
+    "/home/codespace/.nuget/packages/microsoft.entityframeworkcore.tools/11.0.1/microsoft.entityframeworkcore.tools.11.0.1.nupkg.sha512",
     "/home/codespace/.nuget/packages/microsoft.extensions.dependencymodel/10.0.0/microsoft.extensions.dependencymodel.10.0.0.nupkg.sha512",
     "/home/codespace/.nuget/packages/microsoft.identity.client/4.73.1/microsoft.identity.client.4.73.1.nupkg.sha512",
     "/home/codespace/.nuget/packages/microsoft.identity.client.extensions.msal/4.73.1/microsoft.identity.client.extensions.msal.4.73.1.nupkg.sha512",
